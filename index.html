@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://ttokjaetv.github.io/textsize-v1.js"></script>
 <title>증권사 수수료 비교표 · 똑재TV</title>
 <link rel="icon" href="/favicon.ico">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
@@ -1614,7 +1615,7 @@ function placeUnits(){
     if (inp.value === '' || !inp.offsetWidth || inp.scrollWidth > inp.clientWidth + 1) { tag.style.visibility = 'hidden'; return; }
     ['fontFamily', 'fontSize', 'fontWeight', 'fontVariantNumeric', 'letterSpacing'].forEach(function(k){ unitMeasure.style[k] = cs[k]; });
     unitMeasure.textContent = inp.value;
-    var w = unitMeasure.getBoundingClientRect().width;
+    var w = unitMeasure.offsetWidth;   // CSS px (글씨 크기 확대에 안 흔들림)
     var left = parseFloat(cs.paddingLeft) + parseFloat(cs.borderLeftWidth) + w + 4 - inp.scrollLeft;
     tag.style.left = Math.round(left) + 'px';
     tag.style.fontSize = cs.fontSize;
