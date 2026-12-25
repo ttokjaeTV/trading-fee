@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24 12:10 KST",
+  "checked_at": "2026-12-25 12:00 KST",
   "targets": {
     "meritz": {
       "rates": [
@@ -419,7 +419,7 @@
         0.55,
         0.6
       ],
-      "checked_at": "2026-12-24 12:10 KST"
+      "checked_at": "2026-12-25 12:00 KST"
     },
     "daishin": {
       "rates": [
@@ -594,7 +594,7 @@
         0.5,
         0.6
       ],
-      "checked_at": "2026-12-24 12:10 KST"
+      "checked_at": "2026-12-25 12:00 KST"
     },
     "kakaopay": {
       "rates": [
@@ -607,7 +607,7 @@
         0.2,
         0.49
       ],
-      "checked_at": "2026-12-24 12:10 KST"
+      "checked_at": "2026-12-25 12:00 KST"
     }
   }
 }
