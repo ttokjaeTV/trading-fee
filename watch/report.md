@@ -3,6 +3,7 @@
 - 메리츠증권 수수료·세금 — fetch failed
 - 미래에셋증권 수수료 (다이렉트) — fetch failed
 - 미래에셋증권 유관기관제비용 — fetch failed
+- 한국투자증권 수수료 — HTTP 403
 - NH투자증권(나무) 수수료 — fetch failed
 - 삼성증권 수수료 — HTTP 410
 - KB증권 비대면계좌 수수료 — fetch failed
